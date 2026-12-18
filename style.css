@@ -1459,9 +1459,9 @@ a {
 
 /* Official membership graphic in the homepage recognition list. */
 .membership-badge {
-  width: 100%;
-  max-width: 520px;
+  width: 320px;
+  max-width: 100%;
   height: auto;
-  margin-top: 20px;
-  border-radius: 12px;
+  margin-top: 16px;
+  border-radius: 8px;
 }
