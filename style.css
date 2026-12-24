@@ -1535,3 +1535,7 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Keep the site monogram consistent with browser and bookmark icons. */
+.brand-mark { flex: 0 0 38px; overflow: hidden; background: #5148e8; }
+.brand-mark img { display: block; width: 38px; height: 38px; object-fit: contain; }
